@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/1_PresentationLayer/">
+    <Project Path="Sept2026.NLayerArch.csproj" />
+  </Folder>
+  <Folder Name="/2_BusinessLogicLayer/">
+    <Project Path="../Sept2026.NLayerArch.Domain/Sept2026.NLayerArch.Domain.csproj" />
+  </Folder>
+  <Folder Name="/3_DataAccessLayer/">
+    <Project Path="../Sept2026.NLayerArch.DataAccess/Sept2026.NLayerArch.DataAccess.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+</Solution>

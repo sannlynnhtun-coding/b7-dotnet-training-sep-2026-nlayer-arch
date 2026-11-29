@@ -1,0 +1,6 @@
+@Sept2026.NLayerArch_HostAddress = http://localhost:5169
+
+GET {{Sept2026.NLayerArch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
