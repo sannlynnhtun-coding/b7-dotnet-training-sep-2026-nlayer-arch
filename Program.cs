@@ -1,3 +1,7 @@
+using Microsoft.EntityFrameworkCore;
+using Sept2026.NLayerArch.DataAccess.AppDbContextModels;
+using Sept2026.NLayerArch.Domain.Features.CustomerFeature;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -6,6 +10,14 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+//builder.Services.AddScoped<ICustomerService, FakeCustomerService>();
+builder.Services.AddScoped<ICustomerService, CustomerService>();
+
+builder.Services.AddDbContext<AppDbContext>(opt =>
+{
+    opt.UseSqlServer(builder.Configuration.GetConnectionString("DbConnection"));
+});
 
 var app = builder.Build();
 
